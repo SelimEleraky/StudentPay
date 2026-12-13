@@ -1,0 +1,1268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="StudentPay">
+<meta name="application-name" content="StudentPay">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.json">
+<title>StudentPay</title>
+<meta name="description" content="One student card for payments, automatic discounts and loyalty rewards.">
+<meta name="theme-color" id="themeColor" content="#14123A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" id="favicon" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{
+  --ink:#14123A; --ink-2:#2A2760; --muted:#6B6A86; --line:#E6E3DA;
+  --bg:#F6F4EE; --surface:#FFFFFF; --accent:#C8F25A; --accent-ink:#14123A;
+  --brand:#4B3FE0; --good:#0E8A5F; --bad:#C2372F; --warn:#B87400;
+  --radius:18px; --shadow:0 1px 2px rgba(20,18,58,.06),0 8px 24px rgba(20,18,58,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+/* ---- App-like behaviour on phones ---- */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;touch-action:manipulation;overflow-x:hidden;overscroll-behavior:none}
+body{overflow-x:hidden;width:100%;min-height:100vh;min-height:100dvh;position:relative;-webkit-tap-highlight-color:transparent;overscroll-behavior:none}
+#auth,#app{overflow-x:hidden;overflow-x:clip;max-width:100vw}
+button,.nav,.tabs,.quick,.seg,.logo,.card3d,.flip-hint,.merchant,.person,.xbadge,label>span{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img{-webkit-user-drag:none;user-drag:none}
+input,select,textarea{font-size:16px}
+.wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+body.typing .nav{display:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236B6A86' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:40px}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;font-size:15px;line-height:1.45}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+.hidden{display:none!important}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+
+/* ---------- Auth ---------- */
+#auth{min-height:100%;display:flex;flex-direction:column}
+.auth-hero{background:var(--ink);color:#fff;padding:calc(28px + env(safe-area-inset-top)) 0 90px;position:relative;overflow:hidden}
+.auth-hero:after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(200,242,90,.35),transparent 65%)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo img{width:34px;height:34px;object-fit:contain;flex:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
+.scard .brand{display:flex;align-items:center;gap:8px}
+.scard .brand img{width:30px;height:30px;object-fit:contain;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+.auth-hero h1{font-size:30px;line-height:1.15;letter-spacing:-.03em;margin:28px 0 10px;font-weight:800;max-width:15ch}
+.auth-hero p{color:#C9C7E8;max-width:40ch}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.perks span{font-size:12.5px;font-weight:600;padding:6px 11px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+.auth-card{background:var(--surface);border-radius:22px;box-shadow:var(--shadow);padding:22px;margin-top:-64px;position:relative;z-index:1}
+.auth-card h2{font-size:19px;letter-spacing:-.02em}
+.auth-card .sub{color:var(--muted);font-size:13.5px;margin:4px 0 18px}
+.field{display:block;margin-bottom:14px}
+.field span{display:block;font-size:12.5px;font-weight:700;color:var(--ink-2);margin-bottom:6px}
+.field input,.field select{width:100%;height:48px;font-size:16px;-webkit-appearance:none;appearance:none;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;background-color:#fff;outline:none;transition:border-color .15s}
+.field input:focus,.field select:focus{border-color:var(--brand)}
+.hint{font-size:12px;color:var(--muted);margin-top:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 20px;border-radius:14px;font-weight:700;background:var(--ink);color:#fff;width:100%;transition:transform .08s,opacity .15s}
+.btn:active{transform:scale(.985)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn.accent{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.sm{height:38px;padding:0 14px;font-size:13.5px;border-radius:11px;width:auto}
+.err{color:var(--bad);font-size:13px;font-weight:600;min-height:18px;margin:-4px 0 10px}
+.demo-note{font-size:12px;color:var(--muted);text-align:center;margin:14px 0 28px}
+
+/* ---------- App shell ---------- */
+#app{position:fixed;top:0;left:0;right:0;bottom:0;height:100%;display:flex;flex-direction:column;overflow:hidden;background:var(--bg)}
+#app.hidden{display:none}
+.app-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding-bottom:24px}
+.topbar{position:relative;flex:none;z-index:5;padding-top:env(safe-area-inset-top);background:rgba(246,244,238,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.topbar .logo{font-size:17px}
+.who{display:flex;align-items:center;gap:10px}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:13px;text-transform:uppercase}
+.linkbtn{font-size:13px;font-weight:600;color:var(--muted)}
+.linkbtn:hover{color:var(--ink)}
+.page{padding-top:6px}
+.page h2.title{font-size:24px;letter-spacing:-.03em;margin:8px 0 4px}
+.page .lede{color:var(--muted);font-size:14px;margin-bottom:16px}
+
+/* Student card */
+.scard{position:relative;border-radius:22px;padding:20px;color:#fff;background:linear-gradient(135deg,#14123A 0%,#2D2580 55%,#4B3FE0 100%);overflow:hidden;box-shadow:0 14px 34px rgba(43,37,128,.35);aspect-ratio:1.586/1;display:flex;flex-direction:column;justify-content:space-between}
+.scard:before{content:"";position:absolute;width:300px;height:300px;right:-120px;bottom:-150px;border-radius:50%;border:40px solid rgba(200,242,90,.16)}
+/* 3D card */
+.card3d{perspective:1100px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;outline:none;border-radius:22px}
+.card3d:active{cursor:grabbing}
+.card3d:focus-visible{box-shadow:0 0 0 3px var(--brand)}
+.card-inner{position:relative;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;will-change:transform;transform:translateZ(0)}
+.face{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.scard.back{position:absolute;inset:0;transform:rotateY(180deg);padding:0;justify-content:flex-start;background:linear-gradient(135deg,#1B1848 0%,#2A2470 60%,#3B32A8 100%)}
+.scard.back:before{display:none}
+.glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.22) 48%,transparent 62%);background-size:250% 250%;background-position:var(--gx,50%) 50%;mix-blend-mode:screen;opacity:var(--go,.6)}
+.stripe{height:17%;flex:none;background:#0A0920;margin-top:6%}
+.sig-row{display:flex;align-items:center;gap:10px;margin:4% 6% 0}
+.sig{flex:1;height:clamp(26px,8.5vw,34px);border-radius:5px;background:repeating-linear-gradient(135deg,#EDEAF7 0 6px,#DAD5EE 6px 12px);display:flex;align-items:center;padding:0 10px;color:#14123A;font-style:italic;font-weight:600;font-size:13px;overflow:hidden;white-space:nowrap}
+.cvv{background:#fff;color:#14123A;border-radius:5px;height:clamp(26px,8.5vw,34px);padding:0 10px;display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:56px}
+.cvv span{font-size:8.5px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+.cvv b{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;letter-spacing:.12em;line-height:1}
+.pan{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:clamp(16px,5.2vw,23px);font-weight:700;letter-spacing:.1em;margin:4% 6% 0;text-shadow:0 1px 0 rgba(0,0,0,.35);white-space:nowrap}
+.back-meta{display:flex;align-items:flex-end;gap:clamp(10px,4vw,18px);margin:3% 6% 0}
+.back-meta b{white-space:nowrap}
+.back-meta span{display:block;white-space:nowrap;color:#C9C7E8;font-size:9.5px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.back-meta b{font-size:13.5px;letter-spacing:.04em}
+.back-brand{margin-left:auto;font-weight:800;letter-spacing:-.02em;opacity:.9}
+.back-note{margin:auto 6% 4%;padding-top:4px;font-size:9px;color:#9C99C9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flip-hint{text-align:center;font-size:12px;color:var(--muted);font-weight:600;margin-top:10px}
+@media (prefers-reduced-motion: reduce){.glare{display:none}}
+.scard .row{display:flex;justify-content:space-between;align-items:flex-start;position:relative}
+.scard .brand{font-weight:800;letter-spacing:-.02em}
+.verified{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;background:rgba(200,242,90,.16);color:var(--accent);padding:5px 9px;border-radius:99px}
+.verified:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px rgba(200,242,90,.25)}
+.chip{width:40px;height:30px;border-radius:7px;background:linear-gradient(135deg,#E9D99A,#B89A45);position:relative}
+.chip:after{content:"";position:absolute;inset:7px 9px;border:1.5px solid rgba(0,0,0,.25);border-radius:3px}
+.scard .bal-label{font-size:12px;color:#C9C7E8;font-weight:600}
+.scard .bal{font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.scard .bal small{font-size:15px;font-weight:700;color:#C9C7E8;margin-left:4px}
+.scard .meta{display:flex;justify-content:space-between;align-items:flex-end;font-size:12.5px;position:relative;gap:10px}
+.scard .meta b{display:block;font-size:14.5px;letter-spacing:.02em}
+.scard .meta span{color:#C9C7E8;font-size:11px;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.stat{background:var(--surface);border-radius:var(--radius);padding:14px 16px;box-shadow:var(--shadow)}
+.stat span{font-size:12px;color:var(--muted);font-weight:600}
+.stat b{display:block;font-size:22px;letter-spacing:-.03em;margin-top:2px}
+.stat.pts{background:var(--accent)}
+.stat.pts span{color:var(--ink-2)}
+
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:22px}
+.quick button{background:var(--surface);border-radius:16px;padding:14px 8px;box-shadow:var(--shadow);font-weight:700;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.quick button i{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--bg)}
+.quick button svg{width:20px;height:20px}
+
+.section-h{display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 10px}
+.section-h h3{font-size:16px;letter-spacing:-.02em}
+
+/* Lists */
+.list{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.item{display:flex;align-items:center;gap:12px;padding:13px 16px;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:12.5px;flex:none;color:#fff}
+.item .mid{flex:1;min-width:0}
+.item .mid b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .mid small{display:block;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item .right{text-align:right;flex:none}
+.item .right b{display:block;font-size:14px}
+.item .right small{display:block;font-size:12px;font-weight:600}
+.pos{color:var(--good)} .neg{color:var(--ink)} .ptsc{color:var(--brand)}
+.empty{padding:26px 16px;text-align:center;color:var(--muted);font-size:13.5px}
+
+/* Merchants */
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.merchant{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px;text-align:left;border:2px solid transparent;transition:border-color .15s}
+.merchant.sel{border-color:var(--ink)}
+.merchant .ico{margin-bottom:10px}
+.merchant b{display:block;font-size:14.5px}
+.merchant small{display:inline-block;margin-top:6px;font-size:11.5px;font-weight:700;background:var(--accent);padding:3px 8px;border-radius:99px}
+.panel{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin-bottom:18px}
+.breakdown{border-top:1px dashed var(--line);margin:6px 0 16px;padding-top:12px;font-size:14px}
+.breakdown div{display:flex;justify-content:space-between;padding:4px 0}
+.breakdown .tot{font-weight:800;font-size:16px;border-top:1px solid var(--line);margin-top:6px;padding-top:10px}
+.amount-in{position:relative}
+.amount-in input{padding-right:56px;font-size:20px;font-weight:700}
+.amount-in em{position:absolute;right:14px;top:13px;font-style:normal;font-weight:700;color:var(--muted)}
+
+/* Green points */
+.cupbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:46px;border-radius:12px;border:1.5px dashed var(--good);background:#E3F5EC;color:var(--good);font-weight:700;font-size:14px;margin-bottom:14px}
+.cupbtn.on{background:var(--good);color:#fff;border-style:solid}
+.ghead{background:var(--good);color:#fff;border-radius:var(--radius);padding:18px;display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.ghead span{color:#CDEFDF;font-size:12.5px;font-weight:600}
+.ghead b{display:block;font-size:28px;letter-spacing:-.03em;color:#fff}
+.gnote{font-size:13px;color:var(--muted);line-height:1.5;margin-bottom:14px}
+/* Rewards */
+.rhead{background:var(--ink);color:#fff;border-radius:var(--radius);padding:18px;display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.rhead span{color:#C9C7E8;font-size:12.5px;font-weight:600}
+.rhead b{display:block;font-size:28px;letter-spacing:-.03em;color:var(--accent)}
+.tabs{display:flex;background:var(--surface);border-radius:12px;padding:4px;box-shadow:var(--shadow);margin-bottom:14px}
+.tabs button{flex:1;height:38px;border-radius:9px;font-weight:700;font-size:13.5px;color:var(--muted)}
+.tabs button.on{background:var(--ink);color:#fff}
+.ferr{color:var(--bad);font-size:12.5px;font-weight:600;margin-top:5px;display:none}
+.field.bad .ferr{display:block}
+.field.bad input,.field.bad select{border-color:var(--bad);background:#FFF7F6}
+.field.good input{border-color:#9AD3B9}
+.pw{position:relative}
+.pw input{padding-right:70px}
+.pw-eye{position:absolute;right:6px;top:6px;height:36px;padding:0 12px;border-radius:9px;font-size:12.5px;font-weight:700;color:var(--ink-2);background:var(--bg)}
+.pwrules{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pwrules li{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--bg);color:var(--muted)}
+.pwrules li:before{content:"\2022  "}
+.pwrules li.ok{background:#E3F5EC;color:var(--good)}
+.pwrules li.ok:before{content:"\2713  "}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--bg);padding:4px;border-radius:12px}
+.seg button{height:40px;border-radius:9px;font-weight:700;color:var(--muted)}
+.seg button.on{background:var(--ink);color:#fff}
+/* Exclusive (gold) vouchers */
+.vrow.gold{background:linear-gradient(120deg,#FFF6D6 0%,#F7E3A1 45%,#FFF3CC 100%);border-bottom-color:#E9D28A}
+.vrow.gold .mid b{color:#5A4200}
+.vrow.gold .mid small{color:#8A6500}
+.xbadge{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#5A4200;background:linear-gradient(135deg,#F3C94B,#D9A520);padding:2px 8px;border-radius:99px;margin-bottom:4px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.btn.goldbtn{background:linear-gradient(135deg,#F3C94B,#C9921A);color:#3A2A00}
+.xhead{display:block;background:linear-gradient(120deg,#2A2108,#4A3A0E);color:#F7E3A1;border-radius:var(--radius);padding:14px 16px;margin-bottom:14px;font-size:13.5px;font-weight:600}
+.xhead b{color:#FFE28A}
+.mblock{margin-bottom:16px}
+.mblock h4{display:flex;align-items:center;gap:10px;font-size:15px;margin-bottom:8px}
+.mblock h4 .ico{width:30px;height:30px;border-radius:9px;font-size:10.5px}
+.vrow{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.vrow:last-child{border-bottom:0}
+.vrow .mid{flex:1}
+.vrow .mid b{font-size:14px;display:block}
+.vrow .mid small{color:var(--brand);font-weight:700;font-size:12.5px}
+.vcode{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:700;letter-spacing:.06em;background:var(--bg);padding:3px 8px;border-radius:7px;font-size:13px}
+.used{opacity:.5}
+.tag{font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px;background:var(--bg);color:var(--muted)}
+
+/* People chips */
+.people{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:12px;scrollbar-width:none}
+.people::-webkit-scrollbar{display:none}
+.person{flex:none;display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:99px;background:var(--bg);border:1.5px solid var(--line);font-size:13px;font-weight:600}
+.person.sel{border-color:var(--ink);background:#fff}
+.person .avatar{width:26px;height:26px;font-size:11px}
+
+/* Bottom nav */
+.nav{position:relative;flex:none;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.nav .wrap{display:grid;grid-template-columns:repeat(5,1fr);height:66px}
+.nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11px;font-weight:700;color:var(--muted)}
+.nav button svg{width:22px;height:22px}
+.nav button.on{color:var(--ink)}
+.nav button.on svg{color:var(--brand)}
+
+/* Modal + toast */
+.overlay{position:fixed;inset:0;background:rgba(20,18,58,.45);z-index:30;display:flex;align-items:flex-end;justify-content:center;animation:fade .15s}
+.sheet{background:#fff;width:100%;max-width:560px;border-radius:24px 24px 0 0;padding:24px 20px calc(24px + env(safe-area-inset-bottom));animation:up .2s ease-out}
+@media(min-width:640px){.overlay{align-items:center}.sheet{border-radius:24px;max-width:420px}}
+.sheet .big{width:58px;height:58px;border-radius:50%;background:var(--accent);display:grid;place-items:center;margin:0 auto 12px}
+.sheet .big svg{width:28px;height:28px}
+.sheet h3{text-align:center;font-size:20px;letter-spacing:-.02em}
+.sheet p.c{text-align:center;color:var(--muted);font-size:14px;margin:4px 0 14px}
+.code-big{text-align:center;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:24px;font-weight:800;letter-spacing:.1em;background:var(--bg);border:1.5px dashed var(--ink);border-radius:14px;padding:14px;margin:6px 0 16px}
+.toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));transform:translateX(-50%);z-index:40;background:var(--ink);color:#fff;padding:12px 16px;border-radius:14px;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(20,18,58,.3);max-width:calc(100% - 32px);animation:drop .2s ease-out}
+.toast.bad{background:var(--bad)}
+@keyframes fade{from{opacity:0}}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+@keyframes drop{from{transform:translate(-50%,-12px);opacity:0}}
+</style>
+</head>
+<body>
+
+<!-- ================= AUTH ================= -->
+<section id="auth" class="hidden">
+  <div class="auth-hero">
+    <div class="wrap">
+      <div class="logo"><img class="logo-img" alt=""><span class="brand-name">StudentPay</span></div>
+      <h1>Your student ID is now your wallet.</h1>
+      <p>Pay at partner cafes, get your student discount automatically and collect loyalty points on every purchase.</p>
+      <div class="perks"><span>Auto discounts</span><span>Auto points</span><span>Verified students</span><span>Send money</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <form class="auth-card" id="authForm" autocomplete="off" novalidate>
+      <div class="tabs" style="box-shadow:none;background:var(--bg)"><button type="button" class="on" data-amode="signup">Sign up</button><button type="button" data-amode="login">Log in</button></div>
+      <h2 id="authTitle">Get your card</h2>
+      <p class="sub" id="authSub">New here? You start with 1,000 EGP credit and 1,000 points.</p>
+
+      <label class="field" data-f="username"><span>Username</span>
+        <input id="fUser" maxlength="30" placeholder="e.g. Selim Eleraky" autocomplete="username">
+        <div class="hint" data-hint="signup">Spaces are fine. Start with a letter, 3 to 30 characters.</div>
+        <div class="ferr"></div></label>
+
+      <label class="field" data-f="password"><span>Password</span>
+        <div class="pw"><input id="fPass" type="password" maxlength="72" placeholder="At least 8 characters" autocomplete="current-password"><button type="button" class="pw-eye" data-eye="fPass">Show</button></div>
+        <ul class="pwrules" data-hint="signup"><li data-r="len">8 or more characters</li><li data-r="let">A letter</li><li data-r="num">A number</li></ul>
+        <div class="ferr"></div></label>
+
+      <div data-only="signup">
+        <label class="field" data-f="password2"><span>Confirm password</span>
+          <div class="pw"><input id="fPass2" type="password" maxlength="72" placeholder="Type it again" autocomplete="new-password"><button type="button" class="pw-eye" data-eye="fPass2">Show</button></div>
+          <div class="ferr"></div></label>
+
+        <div class="field" data-f="egyptian"><span>Are you an Egyptian student?</span>
+          <div class="seg" role="radiogroup"><button type="button" class="on" data-eg="1" role="radio" aria-checked="true">Yes</button><button type="button" data-eg="0" role="radio" aria-checked="false">No</button></div></div>
+
+        <label class="field" data-f="national_id" id="nidField"><span>National ID number</span>
+          <input id="fNid" inputmode="numeric" maxlength="14" placeholder="14 digits" autocomplete="off">
+          <div class="hint">The 14-digit number on your Egyptian ID card.</div>
+          <div class="ferr"></div></label>
+
+        <label class="field hidden" data-f="passport" id="ppField"><span>Passport number</span>
+          <input id="fPassport" maxlength="9" placeholder="e.g. A12345678" autocomplete="off" style="text-transform:uppercase">
+          <div class="hint">6 to 9 letters and numbers, as printed in your passport.</div>
+          <div class="ferr"></div></label>
+
+        <label class="field" data-f="phone"><span>Phone number</span>
+          <input id="fPhone" type="tel" inputmode="tel" maxlength="18" placeholder="010 1234 5678" autocomplete="tel">
+          <div class="hint" id="phoneHint">Egyptian mobile number.</div>
+          <div class="ferr"></div></label>
+
+        <label class="field" data-f="university"><span>University</span>
+          <select id="fUni"><option value="">Choose your university</option></select>
+          <div class="ferr"></div></label>
+
+        <label class="field" data-f="student_id"><span>University ID number</span>
+          <input id="fSid" maxlength="20" placeholder="e.g. 20231456" autocomplete="off">
+          <div class="hint">As printed on your university card. Letters and numbers only.</div>
+          <div class="ferr"></div></label>
+      </div>
+
+      <div class="err" id="authErr"></div>
+      <button class="btn accent" id="authBtn" type="submit">Create my card</button>
+    </form>
+    <p class="demo-note">MVP demo. Credits and points are test money with no real value.</p>
+  </div>
+</section>
+
+<!-- ================= APP ================= -->
+<section id="app" class="hidden">
+  <header class="topbar">
+    <div class="wrap">
+      <div class="logo"><img class="logo-img" alt=""><span class="brand-name">StudentPay</span></div>
+      <div class="who"><button class="linkbtn" id="logoutBtn">Sign out</button><div class="avatar" id="avatar"></div></div>
+    </div>
+  </header>
+
+  <div class="app-scroll" id="appScroll"><main class="wrap">
+    <!-- HOME -->
+    <div class="page" data-page="home">
+      <div class="card3d" id="card3d" tabindex="0" role="button" aria-label="Student card. Drag to rotate, press Enter to flip.">
+        <div class="card-inner" id="cardInner">
+          <div class="scard face front">
+            <div class="row"><div class="brand"><span class="brand-name">StudentPay</span></div><div class="verified">Verified student</div></div>
+            <div class="row" style="align-items:center"><div><div class="bal-label">Available balance</div><div class="bal" id="cardBal"></div></div><div class="chip"></div></div>
+            <div class="meta">
+              <div><span>Student</span><b id="cardName"></b></div>
+              <div style="text-align:right"><span id="cardUni"></span><b id="cardSid"></b></div>
+            </div>
+            <div class="glare"></div>
+          </div>
+          <div class="scard face back">
+            <div class="stripe"></div>
+            <div class="sig-row"><div class="sig"><span id="cardSig"></span></div><div class="cvv"><span>CVV</span><b id="cardCvv"></b></div></div>
+            <div class="pan" id="cardPan"></div>
+            <div class="back-meta">
+              <div><span>Card holder</span><b id="cardHolder"></b></div>
+              <div><span>Valid thru</span><b id="cardExp"></b></div>
+              <div class="brand-name back-brand">StudentPay</div>
+            </div>
+            <div class="back-note">Demo card for StudentPay MVP. Not valid for payments.</div>
+            <div class="glare"></div>
+          </div>
+        </div>
+      </div>
+      <div class="flip-hint">Drag to rotate &middot; Tap to flip</div>
+      <div class="stats">
+        <div class="stat"><span>Saved with discounts</span><b id="statSaved">0 EGP</b></div>
+        <div class="stat pts"><span>Loyalty points</span><b id="statPts">0</b></div>
+      </div>
+      <div class="quick">
+        <button data-go="pay"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg></i>Pay</button>
+        <button data-go="send"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i>Send</button>
+        <button data-go="rewards"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zM12 7h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z"/></svg></i>Rewards</button>
+        <button id="topupBtn" type="button"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></i>Top-up</button>
+      </div>
+      <div class="section-h"><h3>Recent activity</h3><button class="linkbtn" data-go="activity">See all</button></div>
+      <div class="list" id="recentList"></div>
+      <div style="text-align:center;margin:26px 0 8px"><button class="linkbtn" id="deleteBtn" style="color:var(--bad)">Delete my account</button></div>
+    </div>
+
+    <!-- PAY -->
+    <div class="page hidden" data-page="pay">
+      <h2 class="title">Pay at a partner</h2>
+      <p class="lede">Your student discount is applied automatically and you earn 1 point for every 1 EGP you pay.</p>
+      <div class="mgrid" id="mgrid"></div>
+      <div class="panel" id="payPanel">
+        <label class="field"><span id="payLabel">Bill amount</span>
+          <div class="amount-in"><input id="payAmt" type="number" inputmode="decimal" min="1" step="0.01" placeholder="0.00"><em>EGP</em></div></label>
+        <button type="button" class="cupbtn hidden" id="cupBtn"></button>
+        <div class="breakdown" id="payBreak"></div>
+        <div class="err" id="payErr"></div>
+        <button class="btn" id="payBtn" disabled>Pay now</button>
+      </div>
+    </div>
+
+    <!-- REWARDS -->
+    <div class="page hidden" data-page="rewards">
+      <h2 class="title">Rewards</h2>
+      <p class="lede">Exchange loyalty points for vouchers at partner cafes, or green points for trees.</p>
+      <div class="rhead"><div><span>Your points</span><b id="rPts">0</b></div><div style="text-align:right"><span>Vouchers owned</span><b id="rCount" style="color:#fff">0</b></div></div>
+      <div class="tabs"><button class="on" data-rtab="shop">Get vouchers</button><button data-rtab="mine">My vouchers</button><button data-rtab="green">Plant a tree</button></div>
+      <div id="rShop"></div>
+      <div id="rMine" class="hidden"></div>
+      <div id="rGreen" class="hidden"></div>
+    </div>
+
+    <!-- SEND -->
+    <div class="page hidden" data-page="send">
+      <h2 class="title">Send money</h2>
+      <p class="lede">Instantly send credit to another student by their username.</p>
+      <div class="panel">
+        <label class="field"><span>To</span>
+          <input id="sendTo" list="peopleList" placeholder="Their username" autocomplete="off"></label>
+        <datalist id="peopleList"></datalist>
+        <div class="people" id="peopleChips"></div>
+        <label class="field"><span>Amount</span>
+          <div class="amount-in"><input id="sendAmt" type="number" inputmode="decimal" min="1" step="0.01" placeholder="0.00"><em>EGP</em></div>
+          <div class="hint" id="sendAvail"></div></label>
+        <label class="field"><span>Note (optional)</span>
+          <input id="sendNote" maxlength="80" placeholder="e.g. Lunch split"></label>
+        <div class="err" id="sendErr"></div>
+        <button class="btn" id="sendBtn">Send</button>
+      </div>
+    </div>
+
+    <!-- ACTIVITY -->
+    <div class="page hidden" data-page="activity">
+      <h2 class="title">Activity</h2>
+      <p class="lede">Every payment, transfer, reward and point in one place.</p>
+      <div class="list" id="allList"></div>
+    </div>
+  </main></div>
+
+  <nav class="nav"><div class="wrap">
+    <button data-go="home" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
+    <button data-go="pay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg>Pay</button>
+    <button data-go="rewards"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21.1l1.5-7L2 9.3l7-.8z"/></svg>Rewards</button>
+    <button data-go="send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>Send</button>
+    <button data-go="activity"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Activity</button>
+  </div></nav>
+</section>
+
+<script>
+document.querySelectorAll(".logo-img").forEach(function (i) { i.src = document.getElementById("favicon").href; });
+(function () {
+  "use strict";
+  var BRAND = "StudentPay";               // change your brand name here
+  var API = "api.php";
+  var POLL_MS = 5000;
+
+  var state = { unis: {}, token: null, user: null, tx: [], vouchers: [], merchants: {}, people: [], selMerchant: null, seenTx: 0, trees: [], ownCup: false, green: { per_cup: 5, per_tree: 50, governorates: [] } };
+
+  // ---------- small helpers (all user data goes through textContent) ----------
+  function $(id) { return document.getElementById(id); }
+  function el(tag, attrs) {
+    var n = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (attrs[k] == null) return;
+      if (k === "text") n.textContent = attrs[k];
+      else if (k === "class") n.className = attrs[k];
+      else if (k === "style") n.setAttribute("style", attrs[k]);
+      else if (k.indexOf("on") === 0) n.addEventListener(k.slice(2), attrs[k]);
+      else n.setAttribute(k, attrs[k]);
+    });
+    for (var i = 2; i < arguments.length; i++) {
+      var c = arguments[i];
+      if (c == null || c === false) continue;
+      n.appendChild(typeof c === "string" ? document.createTextNode(c) : c);
+    }
+    return n;
+  }
+  function clear(n) { while (n.firstChild) n.removeChild(n.firstChild); return n; }
+  function egp(p) { return (p / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function initials(name) {
+    var w = String(name || "").trim().split(/\s+/);
+    return (w.length > 1 ? w[0].charAt(0) + w[1].charAt(0) : String(name || "").slice(0, 2)).toUpperCase();
+  }
+  function uniOf(key) { return state.unis[key] || { name: "University", short: "UNI", exclusives: [] }; }
+  function uniShortName(key) { var u = uniOf(key); return u.name.length > 24 ? u.short : u.name; }
+  function num(n) { return Number(n).toLocaleString("en-US"); }
+  function when(iso) {
+    var d = new Date(iso), s = (Date.now() - d.getTime()) / 1000;
+    if (s < 60) return "Just now";
+    if (s < 3600) return Math.floor(s / 60) + " min ago";
+    if (s < 86400) return Math.floor(s / 3600) + " h ago";
+    return d.toLocaleDateString("en-GB", { day: "numeric", month: "short" }) + ", " + d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+  }
+  function store(k, v) { try { if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+  function toast(msg, bad) {
+    var t = el("div", { class: "toast" + (bad ? " bad" : ""), text: msg });
+    document.body.appendChild(t);
+    setTimeout(function () { t.remove(); }, 3200);
+  }
+
+  // Free hosting puts a browser check in front of the server, and its pass expires
+  // (for example after the laptop sleeps). When that happens the server answers with the
+  // check page instead of JSON. We quietly renew the pass in a hidden frame and retry once.
+  var passRenewal = null;
+  function renewPass() {
+    if (passRenewal) return passRenewal;
+    passRenewal = new Promise(function (resolve) {
+      var f = document.createElement("iframe"), done = false;
+      f.setAttribute("aria-hidden", "true");
+      f.style.cssText = "position:absolute;width:0;height:0;border:0;visibility:hidden";
+      function finish() { if (done) return; done = true; setTimeout(function () { f.remove(); passRenewal = null; resolve(); }, 300); }
+      f.onload = function () { setTimeout(finish, 1500); };
+      setTimeout(finish, 7000);
+      f.src = API + "?action=config&renew=" + Date.now();
+      document.body.appendChild(f);
+    });
+    return passRenewal;
+  }
+
+  // Last resort (needed on iPhone Safari): reload the page, which always renews the hosting pass.
+  // Keeps the typed username and the Sign up / Log in tab. Never stores the password.
+  function sget(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+  function sset(k, v) { try { if (v === null) sessionStorage.removeItem(k); else sessionStorage.setItem(k, v); } catch (e) {} }
+  function reconnectByReload() {
+    var last = +(sget("sp_reload_at") || 0);
+    if (Date.now() - last < 30000) return false;          // already tried a moment ago: stop, show the message
+    sset("sp_reload_at", String(Date.now()));
+    var u = document.getElementById("fUser");
+    sset("sp_draft", JSON.stringify({ mode: typeof authMode === "string" ? authMode : "login", user: u ? u.value : "" }));
+    location.reload();
+    return true;
+  }
+
+  function api(action, body, retried) {
+    var headers = { "Content-Type": "application/json" };
+    if (state.token) headers["X-Token"] = state.token;
+    return fetch(API, { method: "POST", headers: headers, body: JSON.stringify(Object.assign({ action: action }, body || {})) })
+      .then(function (r) {
+        return r.json().catch(function () { return null; })
+          .then(function (j) {
+            if (j === null) {
+              if (!retried) return renewPass().then(function () { return api(action, body, true); });
+              if (reconnectByReload()) return new Promise(function () {});
+              throw new Error("Connection to the server was interrupted. Please refresh the page and try again.");
+            }
+            if (r.status === 401) { signOut(true); }
+            if (!j.ok) { var er = new Error(j.error || "Request failed"); er.field = j.field || ""; throw er; }
+            return j;
+          });
+      }, function () {
+        throw new Error("No internet connection. Check your connection and try again.");
+      });
+  }
+
+  function apply(j) {
+    if (j.user) state.user = j.user;
+    if (j.transactions) state.tx = j.transactions;
+    if (j.vouchers) state.vouchers = j.vouchers;
+    if (j.trees) state.trees = j.trees;
+    renderAll();
+  }
+
+  // ---------- auth: sign up / log in with live validation ----------
+  var authMode = "signup", egyptian = true;
+  var GOVS = [1, 2, 3, 4, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 88];
+  function normU(v) { return String(v || "").replace(/\s+/g, " ").trim(); }
+  function fld(name) { return document.querySelector('[data-f="' + name + '"]'); }
+  function setErr(name, msg) {
+    var f = fld(name); if (!f) return;
+    f.classList.toggle("bad", !!msg);
+    var input = f.querySelector("input,select");
+    f.classList.toggle("good", !msg && !!(input && input.value));
+    var e = f.querySelector(".ferr"); if (e) e.textContent = msg || "";
+  }
+
+  var checks = {
+    username: function () {
+      var v = normU($("fUser").value);
+      if (!v) return "Enter your username.";
+      if (authMode === "login") return "";
+      if (v.length < 3 || v.length > 30) return "Username must be 3 to 30 characters.";
+      if (!/^\p{L}/u.test(v)) return "Username must start with a letter, not a number or symbol.";
+      if (!/^[\p{L}\p{N} ._\-]+$/u.test(v)) return "Username can only use letters, numbers, spaces, dots, dashes or underscores.";
+      return "";
+    },
+    password: function () {
+      var v = $("fPass").value;
+      if (!v) return "Enter your password.";
+      if (authMode === "login") return "";
+      if (v.length < 8) return "Password must be at least 8 characters.";
+      if (!/\p{L}/u.test(v) || !/\d/.test(v)) return "Password needs at least one letter and one number.";
+      if (v.toLowerCase() === normU($("fUser").value).toLowerCase()) return "Password cannot be the same as your username.";
+      return "";
+    },
+    password2: function () {
+      var v = $("fPass2").value;
+      if (!v) return "Type your password again.";
+      return v === $("fPass").value ? "" : "Passwords do not match.";
+    },
+    national_id: function () {
+      var n = $("fNid").value.trim();
+      if (!n) return "Enter your National ID number.";
+      if (/\D/.test(n)) return "National ID must contain numbers only.";
+      if (n.length !== 14) return "National ID must be exactly 14 digits (you entered " + n.length + ").";
+      var c = n[0] === "2" ? 1900 : n[0] === "3" ? 2000 : 0;
+      if (!c) return "National ID must start with 2 or 3.";
+      var y = c + +n.substr(1, 2), m = +n.substr(3, 2), d = +n.substr(5, 2);
+      var dt = new Date(y, m - 1, d);
+      if (dt.getFullYear() !== y || dt.getMonth() !== m - 1 || dt.getDate() !== d) return "The birth date inside this National ID is not valid.";
+      var age = (Date.now() - dt.getTime()) / 31557600000;
+      if (age < 15 || age > 80) return "The birth date inside this National ID is not valid for a student.";
+      if (GOVS.indexOf(+n.substr(7, 2)) === -1) return "The governorate code in this National ID is not valid.";
+      return "";
+    },
+    passport: function () {
+      var p = $("fPassport").value.replace(/\s+/g, "").toUpperCase();
+      if (!p) return "Enter your passport number.";
+      if (!/^[A-Z0-9]+$/.test(p)) return "Passport number can only contain letters and numbers.";
+      if (p.length < 6 || p.length > 9) return "Passport number must be 6 to 9 characters.";
+      if (!/\d/.test(p)) return "Passport number must include numbers.";
+      return "";
+    },
+    phone: function () {
+      var raw = $("fPhone").value.replace(/[\s\-()]/g, "");
+      if (!raw) return "Enter your phone number.";
+      if (!/^\+?\d+$/.test(raw)) return "Phone number can only contain numbers (and + at the start).";
+      if (/^(?:\+20|0020|20)?0?1[0125]\d{8}$/.test(raw)) return "";
+      if (egyptian) return "Enter a valid Egyptian mobile number, e.g. 010 1234 5678.";
+      if (/^\+\d{8,15}$/.test(raw)) return "";
+      return "Enter an Egyptian mobile (010...) or an international number starting with +.";
+    },
+    university: function () { return $("fUni").value ? "" : "Choose your university."; },
+    student_id: function () {
+      var s = $("fSid").value.replace(/\s+/g, "");
+      if (!s) return "Enter your University ID number.";
+      if (!/^[A-Za-z0-9]+$/.test(s)) return "University ID can only contain letters and numbers.";
+      if (s.length < 4 || s.length > 20) return "University ID must be 4 to 20 characters.";
+      if (!/\d/.test(s)) return "University ID must include numbers.";
+      return "";
+    }
+  };
+  function activeFields() {
+    if (authMode === "login") return ["username", "password"];
+    return ["username", "password", "password2", egyptian ? "national_id" : "passport", "phone", "university", "student_id"];
+  }
+  function check(name) { var m = checks[name](); setErr(name, m); return !m; }
+
+  // Validate when leaving a field; re-check live once a field has shown an error.
+  activeFieldsAll().forEach(function (name) {
+    var input = fld(name).querySelector("input,select");
+    input.addEventListener("blur", function () { if (input.value) check(name); });
+    input.addEventListener("input", function () { if (fld(name).classList.contains("bad")) check(name); });
+    input.addEventListener("change", function () { if (name === "university") check(name); });
+  });
+  function activeFieldsAll() { return ["username", "password", "password2", "national_id", "passport", "phone", "university", "student_id"]; }
+
+  // Stop wrong characters at the keyboard and say why.
+  function guard(id, name, bad, msg, transform) {
+    $(id).addEventListener("input", function () {
+      var el2 = $(id), v = el2.value;
+      if (bad.test(v)) {
+        el2.value = v.replace(bad, "");
+        setErr(name, msg);
+      }
+      if (transform) el2.value = transform(el2.value);
+    });
+  }
+  guard("fNid", "national_id", /\D/g, "National ID is numbers only. Letters and symbols are not allowed.");
+  guard("fPhone", "phone", /[^\d\s\-+()]|(?!^)\+/g, "Phone number can only contain numbers.");
+  guard("fSid", "student_id", /[^A-Za-z0-9]/g, "University ID can only contain letters and numbers.");
+  guard("fPassport", "passport", /[^A-Za-z0-9]/g, "Passport number can only contain letters and numbers.", function (v) { return v.toUpperCase(); });
+  $("fUser").addEventListener("input", function () {
+    if (/[^\p{L}\p{N} ._\-]/u.test($("fUser").value) || /^[^\p{L}]/u.test($("fUser").value)) check("username");
+  });
+
+  // Live password rules
+  function pwRules() {
+    var v = $("fPass").value;
+    var r = { len: v.length >= 8, let: /\p{L}/u.test(v), num: /\d/.test(v) };
+    document.querySelectorAll(".pwrules li").forEach(function (li) { li.classList.toggle("ok", !!r[li.getAttribute("data-r")]); });
+  }
+  $("fPass").addEventListener("input", function () { pwRules(); if (fld("password2").classList.contains("bad")) check("password2"); });
+
+  // Show / hide password
+  document.querySelectorAll("[data-eye]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var i = $(b.getAttribute("data-eye")), show = i.type === "password";
+      i.type = show ? "text" : "password"; b.textContent = show ? "Hide" : "Show";
+    });
+  });
+
+  // Egyptian? Yes / No
+  function setEgyptian(yes) {
+    egyptian = yes;
+    document.querySelectorAll("[data-eg]").forEach(function (b) {
+      var on = (b.getAttribute("data-eg") === "1") === yes;
+      b.classList.toggle("on", on); b.setAttribute("aria-checked", on ? "true" : "false");
+    });
+    $("nidField").classList.toggle("hidden", !yes);
+    $("ppField").classList.toggle("hidden", yes);
+    $("phoneHint").textContent = yes ? "Egyptian mobile number." : "Egyptian mobile, or international with country code (e.g. +44 7700 900123).";
+    setErr("national_id", ""); setErr("passport", "");
+    if ($("fPhone").value) check("phone");
+  }
+  document.querySelectorAll("[data-eg]").forEach(function (b) {
+    b.addEventListener("click", function () { setEgyptian(b.getAttribute("data-eg") === "1"); });
+  });
+
+  function setAuthMode(m) {
+    authMode = m;
+    document.querySelectorAll("[data-amode]").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-amode") === m); });
+    $("authTitle").textContent = m === "signup" ? "Get your card" : "Welcome back";
+    $("authSub").textContent = m === "signup" ? "New here? You start with 1,000 EGP credit and 1,000 points." : "Log in with your username and password.";
+    document.querySelectorAll("[data-only=signup],[data-hint=signup]").forEach(function (n) { n.classList.toggle("hidden", m !== "signup"); });
+    $("fPass").setAttribute("autocomplete", m === "signup" ? "new-password" : "current-password");
+    $("fPass").setAttribute("placeholder", m === "signup" ? "At least 8 characters" : "Your password");
+    $("authBtn").textContent = m === "signup" ? "Create my card" : "Log in";
+    $("authErr").textContent = "";
+    activeFieldsAll().forEach(function (n) { setErr(n, ""); });
+  }
+  document.querySelectorAll("[data-amode]").forEach(function (b) {
+    b.addEventListener("click", function () { setAuthMode(b.getAttribute("data-amode")); });
+  });
+  setAuthMode("signup");
+
+  function resetAuthForm() {
+    ["fUser", "fPass", "fPass2", "fNid", "fPassport", "fPhone", "fSid"].forEach(function (id) { $(id).value = ""; });
+    $("fUni").value = ""; setEgyptian(true); pwRules();
+  }
+
+  $("authForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    $("authErr").textContent = "";
+    var first = null;
+    activeFields().forEach(function (n) { if (!check(n) && !first) first = n; });
+    if (first) { var fi = fld(first).querySelector("input,select"); if (fi) fi.focus(); $("authErr").textContent = "Please fix the highlighted fields."; return; }
+
+    var btn = $("authBtn");
+    btn.disabled = true; btn.textContent = authMode === "signup" ? "Creating your card..." : "Logging in...";
+    var body = authMode === "login"
+      ? { username: normU($("fUser").value), password: $("fPass").value }
+      : { username: normU($("fUser").value), password: $("fPass").value, egyptian: egyptian,
+          national_id: egyptian ? $("fNid").value.trim() : "", passport: egyptian ? "" : $("fPassport").value,
+          phone: $("fPhone").value, university: $("fUni").value, student_id: $("fSid").value };
+    api(authMode, body)
+      .then(function (j) {
+        state.token = j.token; store("cp_token", j.token);
+        state.seenTx = 0;
+        apply(j); markSeen(); showApp(); resetAuthForm();
+        toast(j.new ? "Welcome! 1,000 EGP and 1,000 points added." : "Welcome back, " + j.user.username);
+      })
+      .catch(function (err) {
+        if (err.field && fld(err.field)) { setErr(err.field, err.message); var fi = fld(err.field).querySelector("input,select"); if (fi) fi.focus(); }
+        else $("authErr").textContent = err.message;
+      })
+      .then(function () { btn.disabled = false; btn.textContent = authMode === "signup" ? "Create my card" : "Log in"; });
+  });
+
+  function signOut(silent) {
+    if (state.token && !silent) api("logout").catch(function () {});
+    state.token = null; state.user = null; store("cp_token", null);
+    resetAuthForm(); setAuthMode("login");
+    $("app").classList.add("hidden"); $("auth").classList.remove("hidden");
+    if (silent) toast("Your session ended. Please log in again.", true);
+  }
+  $("logoutBtn").addEventListener("click", function () { signOut(false); });
+
+  $("deleteBtn").addEventListener("click", function () {
+    var u = state.user; if (!u) return;
+    var ov = el("div", { class: "overlay" });
+    var input = el("input", { type: "password", placeholder: "Your password", autocomplete: "current-password" });
+    var err = el("div", { class: "err" });
+    var go = el("button", { class: "btn", style: "background:var(--bad)" }, "Delete permanently");
+    go.addEventListener("click", function () {
+      if (!input.value) { err.textContent = "Enter your password to confirm."; return; }
+      go.disabled = true; go.textContent = "Deleting...";
+      api("delete_account", { password: input.value })
+        .then(function () {
+          ov.remove();
+          state.token = null; state.user = null; store("cp_token", null);
+          resetAuthForm(); setAuthMode("signup");
+          $("app").classList.add("hidden"); $("auth").classList.remove("hidden");
+          toast("Account " + u.username + " deleted");
+        })
+        .catch(function (e) { err.textContent = e.message; go.disabled = false; go.textContent = "Delete permanently"; });
+    });
+    ov.appendChild(el("div", { class: "sheet" },
+      el("h3", { text: "Delete " + u.username + "?" }),
+      el("p", { class: "c", text: "This removes your balance, points, vouchers and history. It cannot be undone." }),
+      el("label", { class: "field" }, el("span", { text: "Enter your password to confirm" }), input),
+      err, go,
+      el("button", { class: "btn ghost", style: "margin-top:10px", onclick: function () { ov.remove(); } }, "Cancel")));
+    ov.addEventListener("click", function (e) { if (e.target === ov) ov.remove(); });
+    document.body.appendChild(ov);
+    input.focus();
+  });
+
+  function showApp() {
+    $("auth").classList.add("hidden"); $("app").classList.remove("hidden");
+    go("home");
+    loadPeople();
+  }
+
+  // ---------- top-up ----------
+  $("topupBtn").addEventListener("click", function () {
+    var ov = el("div", { class: "overlay" });
+    var amt = el("input", { type: "number", inputmode: "decimal", min: "1", step: "0.01", placeholder: "0.00" });
+    var sel = el("select", {});
+    sel.appendChild(el("option", { value: "" }, "Choose a method"));
+    sel.appendChild(el("option", { value: "InstaPay" }, "InstaPay"));
+    sel.appendChild(el("option", { value: "Fawry" }, "Fawry"));
+    var err = el("div", { class: "err" });
+    var go = el("button", { class: "btn" }, "Continue");
+    go.addEventListener("click", function () {
+      var v = parseFloat(amt.value);
+      if (!(v > 0)) { err.textContent = "Enter an amount."; return; }
+      if (!sel.value) { err.textContent = "Choose InstaPay or Fawry."; return; }
+      go.disabled = true; go.textContent = "Adding...";
+      api("topup", { amount: amt.value, method: sel.value })
+        .then(function (j) {
+          ov.remove();
+          apply(j); markSeen();
+          sheet("Top-up successful", egp(j.amount) + " EGP added via " + j.method, null);
+        })
+        .catch(function (e) { err.textContent = e.message; go.disabled = false; go.textContent = "Continue"; });
+    });
+    ov.appendChild(el("div", { class: "sheet" },
+      el("h3", {}, "Top-up"),
+      el("p", { class: "c" }, "Add money to your card."),
+      el("label", { class: "field" }, el("span", {}, "Amount"), el("div", { class: "amount-in" }, amt, el("em", {}, "EGP"))),
+      el("label", { class: "field" }, el("span", {}, "Payment method"), sel),
+      err, go,
+      el("button", { class: "btn ghost", style: "margin-top:10px", onclick: function () { ov.remove(); } }, "Cancel")));
+    ov.addEventListener("click", function (e) { if (e.target === ov) ov.remove(); });
+    document.body.appendChild(ov);
+    amt.focus();
+  });
+
+  // ---------- navigation ----------
+  function go(page) {
+    document.querySelectorAll(".page").forEach(function (p) { p.classList.toggle("hidden", p.getAttribute("data-page") !== page); });
+    document.querySelectorAll(".nav button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-go") === page); });
+    if (page === "send") loadPeople();
+    $("appScroll").scrollTop = 0;
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-go]");
+    if (b) go(b.getAttribute("data-go"));
+  });
+
+  // ---------- rendering ----------
+  function txRow(t) {
+    var styleMap = {
+      welcome: ["#4B3FE0", "SP"], sent: ["#14123A", "OUT"], received: ["#0E8A5F", "IN"], topup: ["#0E8A5F", "TOP"], tree: ["#0E8A5F", "TREE"],
+      purchase: ["#B5562A", "PAY"], redeem: ["#B87400", "PTS"]
+    };
+    var s = styleMap[t.type] || ["#6B6A86", "TX"];
+    if (t.type === "purchase" || t.type === "redeem") {
+      Object.keys(state.merchants).forEach(function (k) {
+        var m = state.merchants[k];
+        if (t.title.indexOf(m.name) !== -1) s = [m.color, m.short];
+      });
+    }
+    var right = el("div", { class: "right" });
+    if (t.amount !== 0) right.appendChild(el("b", { class: t.amount > 0 ? "pos" : "neg", text: (t.amount > 0 ? "+" : "-") + egp(Math.abs(t.amount)) + " EGP" }));
+    if (t.points !== 0) right.appendChild(el("small", { class: "ptsc", text: (t.points > 0 ? "+" : "") + num(t.points) + " pts" }));
+    return el("div", { class: "item" },
+      el("div", { class: "ico", style: "background:" + s[0], text: s[1] }),
+      el("div", { class: "mid" }, el("b", { text: t.title }), el("small", { text: (t.detail ? t.detail + " \u00b7 " : "") + when(t.created_at) })),
+      right);
+  }
+
+  function renderTxList(node, rows) {
+    clear(node);
+    if (!rows.length) { node.appendChild(el("div", { class: "empty", text: "No activity yet." })); return; }
+    rows.forEach(function (t) { node.appendChild(txRow(t)); });
+  }
+
+  function renderAll() {
+    var u = state.user; if (!u) return;
+    document.querySelectorAll(".brand-name").forEach(function (n) { n.textContent = BRAND; });
+    $("avatar").textContent = initials(u.username);
+    $("cardBal").textContent = "";
+    $("cardBal").appendChild(document.createTextNode(egp(u.balance)));
+    $("cardBal").appendChild(el("small", { text: "EGP" }));
+    $("cardName").textContent = u.username;
+    $("cardSid").textContent = u.student_id;
+    $("cardUni").textContent = uniShortName(u.university);
+    var pan = String(u.card_pan || "");
+    $("cardPan").textContent = pan.replace(/(\d{4})(?=\d)/g, "$1 ");
+    $("cardExp").textContent = u.card_exp || "";
+    $("cardCvv").textContent = u.card_cvv || "";
+    $("cardHolder").textContent = u.username.toUpperCase();
+    $("cardSig").textContent = u.username;
+    $("statPts").textContent = num(u.points);
+    var saved = 0;
+    state.tx.forEach(function (t) {
+      if (t.type === "purchase") {
+        var m = /\(-([\d,.]+) EGP\)/.exec(t.detail);
+        if (m) saved += Math.round(parseFloat(m[1].replace(/,/g, "")) * 100);
+      }
+    });
+    $("statSaved").textContent = egp(saved) + " EGP";
+    renderTxList($("recentList"), state.tx.slice(0, 5));
+    renderTxList($("allList"), state.tx);
+    $("sendAvail").textContent = "Available: " + egp(u.balance) + " EGP";
+    renderMerchants(); renderPay(); renderRewards();
+  }
+
+  // ---------- pay ----------
+  function renderMerchants() {
+    var g = clear($("mgrid"));
+    Object.keys(state.merchants).forEach(function (k) {
+      var m = state.merchants[k];
+      g.appendChild(el("button", { class: "merchant" + (state.selMerchant === k ? " sel" : ""), onclick: function () { state.selMerchant = k; renderMerchants(); renderPay(); $("payAmt").focus(); } },
+        el("div", { class: "ico", style: "background:" + m.color, text: m.short }),
+        el("b", { text: m.name }),
+        el("small", { text: m.discount + "% student discount" })));
+    });
+  }
+  function renderPay() {
+    var m = state.merchants[state.selMerchant];
+    var amt = Math.round(parseFloat($("payAmt").value || "0") * 100);
+    var b = clear($("payBreak"));
+    var cb = $("cupBtn");
+    cb.classList.toggle("hidden", !m);
+    cb.classList.toggle("on", state.ownCup);
+    cb.textContent = state.ownCup ? "\u2713 Their own cup \u00b7 +" + state.green.per_cup + " green points" : "Their own cup \u00b7 earn " + state.green.per_cup + " green points";
+    $("payLabel").textContent = m ? "Bill amount at " + m.name : "Choose a partner above, then enter the bill";
+    if (!m || !(amt > 0)) { $("payBtn").disabled = true; b.appendChild(el("div", {}, el("span", { text: "Discount and points are calculated automatically." }))); return; }
+    var disc = Math.round(amt * m.discount / 100), pay = amt - disc, pts = Math.floor(pay / 100);
+    b.appendChild(el("div", {}, el("span", { text: "Bill" }), el("span", { text: egp(amt) + " EGP" })));
+    b.appendChild(el("div", { class: "pos" }, el("span", { text: "Student discount (" + m.discount + "%)" }), el("span", { text: "-" + egp(disc) + " EGP" })));
+    b.appendChild(el("div", { class: "ptsc" }, el("span", { text: "Points you earn" }), el("span", { text: "+" + num(pts) + " pts" })));
+    b.appendChild(el("div", { class: "tot" }, el("span", { text: "You pay" }), el("span", { text: egp(pay) + " EGP" })));
+    $("payBtn").disabled = pay > state.user.balance;
+    $("payErr").textContent = pay > state.user.balance ? "Not enough balance." : "";
+  }
+  $("payAmt").addEventListener("input", renderPay);
+  $("cupBtn").addEventListener("click", function () { state.ownCup = !state.ownCup; renderPay(); });
+  $("payBtn").addEventListener("click", function () {
+    var btn = $("payBtn"); btn.disabled = true; btn.textContent = "Paying...";
+    api("pay", { merchant: state.selMerchant, amount: $("payAmt").value, own_cup: state.ownCup })
+      .then(function (j) {
+        apply(j); markSeen(); $("payAmt").value = ""; state.ownCup = false; renderPay();
+        var r = j.receipt;
+        sheet("Payment successful", "Paid at " + r.merchant, [
+          ["Bill", egp(r.bill) + " EGP"], ["Student discount (" + r.discount_pct + "%)", "-" + egp(r.discount) + " EGP"],
+          ["Points earned", "+" + num(r.points) + " pts"]
+        ].concat(r.green ? [["Green points (own cup)", "+" + num(r.green)]] : [], [["Total paid", egp(r.charged) + " EGP"]]));
+      })
+      .catch(function (e) { $("payErr").textContent = e.message; })
+      .then(function () { btn.textContent = "Pay now"; renderPay(); });
+  });
+
+  // ---------- rewards ----------
+  var rtab = "shop";
+  document.querySelectorAll("[data-rtab]").forEach(function (b) {
+    b.addEventListener("click", function () { rtab = b.getAttribute("data-rtab"); renderRewards(); });
+  });
+  function renderRewards() {
+    var u = state.user;
+    $("rPts").textContent = num(u.points);
+    $("rCount").textContent = state.vouchers.filter(function (v) { return !Number(v.used); }).length;
+    document.querySelectorAll("[data-rtab]").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-rtab") === rtab); });
+    $("rShop").classList.toggle("hidden", rtab !== "shop");
+    $("rMine").classList.toggle("hidden", rtab !== "mine");
+    $("rGreen").classList.toggle("hidden", rtab !== "green");
+    renderGreen();
+
+    var shop = clear($("rShop"));
+    var uni = uniOf(u.university), xs = uni.exclusives || [];
+    function vRow(v, m, x) {
+      var can = u.points >= v.cost, mid = el("div", { class: "mid" });
+      if (x) mid.appendChild(el("span", { class: "xbadge", text: "\u2605 " + uni.short + " exclusive" }));
+      mid.appendChild(el("b", { text: v.title }));
+      mid.appendChild(el("small", { text: (x ? m.name + " \u00b7 " : "") + num(v.cost) + " pts" }));
+      return el("div", { class: "vrow" + (x ? " gold" : "") }, mid,
+        el("button", { class: "btn sm" + (can ? (x ? " goldbtn" : " accent") : " ghost"), disabled: can ? null : "disabled", onclick: function (e) { redeem(v, m, e.currentTarget, x); } }, can ? "Redeem" : "Need " + num(v.cost - u.points)));
+    }
+    if (xs.length) {
+      var xl = el("div", { class: "list" });
+      xs.forEach(function (x) { var m = state.merchants[x.merchant]; if (m) xl.appendChild(vRow(x, m, true)); });
+      shop.appendChild(el("div", { class: "mblock" },
+        el("div", { class: "xhead" }, "\u2605 ", el("b", { text: "Exclusive for " + uni.name + " students" }), el("br"), "Only students of your university can redeem these."),
+        xl));
+    }
+    Object.keys(state.merchants).forEach(function (k) {
+      var m = state.merchants[k], list = el("div", { class: "list" });
+      m.vouchers.forEach(function (v) { list.appendChild(vRow(v, m, false)); });
+      shop.appendChild(el("div", { class: "mblock" },
+        el("h4", {}, el("span", { class: "ico", style: "background:" + m.color, text: m.short }), m.name), list));
+    });
+
+    var mine = clear($("rMine"));
+    if (!state.vouchers.length) { mine.appendChild(el("div", { class: "list" }, el("div", { class: "empty", text: "No vouchers yet. Redeem your points in Get vouchers." }))); return; }
+    var l = el("div", { class: "list" });
+    state.vouchers.forEach(function (v) {
+      var m = state.merchants[v.merchant] || { color: "#6B6A86", short: "?", name: v.merchant };
+      var used = Number(v.used) === 1, x = Number(v.exclusive) === 1;
+      var mid = el("div", { class: "mid" });
+      if (x) mid.appendChild(el("span", { class: "xbadge", text: "\u2605 Exclusive" }));
+      mid.appendChild(el("b", { text: m.name + ": " + v.title }));
+      mid.appendChild(el("span", { class: "vcode", text: v.code }));
+      l.appendChild(el("div", { class: "vrow" + (x ? " gold" : "") + (used ? " used" : "") },
+        el("div", { class: "ico", style: "background:" + m.color, text: m.short }), mid,
+        used ? el("span", { class: "tag", text: "Used" }) :
+          el("button", { class: "btn sm ghost", onclick: function () { useVoucher(v); } }, "Mark used")));
+    });
+    mine.appendChild(l);
+  }
+  var plantGov = "";
+  function renderGreen() {
+    var u = state.user, g = state.green, box = clear($("rGreen"));
+    var gp = Number(u.green_points || 0), can = gp >= g.per_tree;
+    box.appendChild(el("div", { class: "ghead" },
+      el("div", {}, el("span", { text: "Your green points" }), el("b", { text: num(gp) })),
+      el("div", { style: "text-align:right" }, el("span", { text: "Trees planted" }), el("b", { text: String(state.trees.length) }))));
+    box.appendChild(el("p", { class: "gnote", text: "Earn " + g.per_cup + " green points every time you drink from your own cup instead of a disposable one. " + g.per_tree + " green points plant one tree in Egypt. Green points are personal and can\u2019t be sent to anyone." }));
+    var sel = el("select", {});
+    sel.appendChild(el("option", { value: "" }, "Choose a governorate"));
+    g.governorates.forEach(function (n) { sel.appendChild(el("option", { value: n, selected: n === plantGov ? "selected" : null }, n)); });
+    var btn = el("button", { class: "btn" + (can ? "" : " ghost"), disabled: "disabled" }, can ? "Plant a tree" : "Need " + num(g.per_tree - gp) + " more green points");
+    function sync() { plantGov = sel.value; btn.disabled = !(can && plantGov); if (can && plantGov) btn.removeAttribute("disabled"); else btn.setAttribute("disabled", "disabled"); }
+    sel.addEventListener("change", sync);
+    btn.addEventListener("click", function () {
+      btn.disabled = true;
+      api("plant_tree", { governorate: sel.value })
+        .then(function (j) {
+          plantGov = ""; apply(j); markSeen();
+          sheet("Tree planted", "A tree will be planted in " + j.governorate, null);
+        })
+        .catch(function (e) { toast(e.message, true); sync(); });
+    });
+    box.appendChild(el("div", { class: "panel" }, el("label", { class: "field" }, el("span", { text: "Where should we plant it?" }), sel), btn));
+    sync();
+    if (state.trees.length) {
+      var l = el("div", { class: "list" });
+      state.trees.forEach(function (t) {
+        l.appendChild(el("div", { class: "vrow" }, el("div", { class: "ico", style: "background:#0E8A5F", text: "TREE" }),
+          el("div", { class: "mid" }, el("b", { text: "Tree in " + t.governorate }), el("small", { text: when(t.created_at) }))));
+      });
+      box.appendChild(l);
+    }
+  }
+  function redeem(v, m, btn, exclusive) {
+    btn.disabled = true;
+    api("redeem", { voucher_id: v.id })
+      .then(function (j) {
+        apply(j); markSeen();
+        sheet(exclusive ? "Exclusive voucher ready" : "Voucher ready", m.name + ": " + v.title, null, j.code);
+      })
+      .catch(function (e) { toast(e.message, true); btn.disabled = false; });
+  }
+  function useVoucher(v) {
+    api("use_voucher", { id: v.id }).then(function (j) { apply(j); toast("Voucher marked as used"); }).catch(function (e) { toast(e.message, true); });
+  }
+
+  // ---------- send ----------
+  function loadPeople() {
+    if (!state.token) return;
+    api("directory").then(function (j) {
+      state.people = j.people;
+      var dl = clear($("peopleList")), chips = clear($("peopleChips"));
+      j.people.forEach(function (p) {
+        dl.appendChild(el("option", { value: p.username }));
+      });
+      j.people.slice(0, 15).forEach(function (p) {
+        chips.appendChild(el("button", { class: "person" + ($("sendTo").value.toLowerCase() === p.username.toLowerCase() ? " sel" : ""), type: "button", "data-u": p.username,
+          onclick: function () { $("sendTo").value = p.username; loadPeopleSel(); } },
+          el("span", { class: "avatar", text: initials(p.username) }), p.username));
+      });
+      if (!j.people.length) chips.appendChild(el("span", { class: "hint", text: "No other students yet. Share the link with a friend to try transfers." }));
+    }).catch(function () {});
+  }
+  function loadPeopleSel() {
+    var v = $("sendTo").value.toLowerCase();
+    $("peopleChips").querySelectorAll(".person").forEach(function (c) { c.classList.toggle("sel", (c.getAttribute("data-u") || "").toLowerCase() === v.replace(/^@/, "").replace(/\s+/g, " ").trim()); });
+  }
+  $("sendTo").addEventListener("input", loadPeopleSel);
+  $("sendBtn").addEventListener("click", function () {
+    var btn = $("sendBtn"); $("sendErr").textContent = "";
+    var to = $("sendTo").value.trim().replace(/^@/, ""), amt = $("sendAmt").value;
+    if (!to) { $("sendErr").textContent = "Choose who to send to."; return; }
+    if (!(parseFloat(amt) > 0)) { $("sendErr").textContent = "Enter an amount."; return; }
+    btn.disabled = true; btn.textContent = "Sending...";
+    api("transfer", { to: to, amount: amt, note: $("sendNote").value })
+      .then(function (j) {
+        apply(j); markSeen();
+        sheet("Money sent", egp(Math.round(parseFloat(amt) * 100)) + " EGP to " + j.to, null);
+        $("sendAmt").value = ""; $("sendNote").value = "";
+      })
+      .catch(function (e) { $("sendErr").textContent = e.message; })
+      .then(function () { btn.disabled = false; btn.textContent = "Send"; });
+  });
+
+  // ---------- modal ----------
+  function sheet(title, sub, rows, code) {
+    var ov = el("div", { class: "overlay" });
+    var check = '<svg viewBox="0 0 24 24" fill="none" stroke="#14123A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
+    var big = el("div", { class: "big" }); big.innerHTML = check;
+    var s = el("div", { class: "sheet" }, big, el("h3", { text: title }), el("p", { class: "c", text: sub }));
+    if (code) { s.appendChild(el("div", { class: "code-big", text: code })); s.appendChild(el("p", { class: "c", text: "Show this code at the counter. You can find it any time in My vouchers." })); }
+    if (rows) {
+      var b = el("div", { class: "breakdown" });
+      rows.forEach(function (r, i) { b.appendChild(el("div", { class: i === rows.length - 1 ? "tot" : "" }, el("span", { text: r[0] }), el("span", { text: r[1] }))); });
+      s.appendChild(b);
+    }
+    s.appendChild(el("button", { class: "btn", onclick: function () { ov.remove(); } }, "Done"));
+    ov.appendChild(s);
+    ov.addEventListener("click", function (e) { if (e.target === ov) ov.remove(); });
+    document.body.appendChild(ov);
+  }
+
+  // ---------- live updates (incoming transfers) ----------
+  function markSeen() { state.tx.forEach(function (t) { if (t.id > state.seenTx) state.seenTx = t.id; }); }
+  function poll() {
+    if (!state.token || document.hidden) return;
+    api("me").then(function (j) {
+      var fresh = (j.transactions || []).filter(function (t) { return t.id > state.seenTx && t.type === "received"; });
+      apply(j);
+      fresh.forEach(function (t) { toast(t.title + ": +" + egp(t.amount) + " EGP"); });
+      markSeen();
+    }).catch(function () {});
+  }
+  setInterval(poll, POLL_MS);
+  document.addEventListener("visibilitychange", poll);
+  var hiddenAt = 0;
+  function resumeCheck() {
+    if (document.hidden) { hiddenAt = Date.now(); return; }
+    if (hiddenAt && Date.now() - hiddenAt > 10 * 60 * 1000) {
+      var u = document.getElementById("fUser");
+      sset("sp_draft", JSON.stringify({ mode: authMode, user: u ? u.value : "" }));
+      sset("sp_reload_at", String(Date.now()));
+      location.reload();
+    }
+  }
+  document.addEventListener("visibilitychange", resumeCheck);
+  window.addEventListener("pageshow", function (e) { if (e.persisted) { hiddenAt = hiddenAt || 1; resumeCheck(); } });
+
+  // ---------- 3D card: drag, flip, momentum (transform-only, one rAF loop) ----------
+  (function cardPhysics() {
+    var wrap = $("card3d"), inner = $("cardInner");
+    var C = { ry: 0, rx: 0, vy: 0, vx: 0, ty: 0, tx: 0, hy: 0, hx: 0, drag: null, raf: 0, last: 0 };
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    function clamp(v, a, b) { return v < a ? a : v > b ? b : v; }
+    function face(a) { return Math.round(a / 180) * 180; }
+
+    function paint() {
+      inner.style.transform = "rotateX(" + C.rx.toFixed(2) + "deg) rotateY(" + C.ry.toFixed(2) + "deg)";
+      var s = Math.sin(C.ry * Math.PI / 180), tilt = Math.abs(C.rx) / 28;
+      inner.style.setProperty("--gx", (50 + s * 45 - C.rx).toFixed(1) + "%");
+      inner.style.setProperty("--go", (0.35 + Math.abs(s) * 0.5 + tilt * 0.3).toFixed(2));
+    }
+
+    function step(now) {
+      var dt = C.last ? Math.min(3, (now - C.last) / 16.667) : 1;
+      C.last = now;
+      if (!C.drag) {
+        var k = reduce ? 0.5 : 0.11, damp = Math.pow(reduce ? 0.5 : 0.78, dt);
+        var gy = C.ty + C.hy, gx = C.tx + C.hx;
+        C.vy = (C.vy + (gy - C.ry) * k * dt) * damp;
+        C.vx = (C.vx + (gx - C.rx) * k * dt) * damp;
+        C.ry += C.vy * dt; C.rx += C.vx * dt;
+        if (Math.abs(C.vy) < 0.01 && Math.abs(C.vx) < 0.01 && Math.abs(gy - C.ry) < 0.02 && Math.abs(gx - C.rx) < 0.02) {
+          C.ry = gy; C.rx = gx; paint(); C.raf = 0; C.last = 0; return;
+        }
+      }
+      paint();
+      C.raf = requestAnimationFrame(step);
+    }
+    function kick() { if (!C.raf) { C.last = 0; C.raf = requestAnimationFrame(step); } }
+
+    function flip() { C.ty = face(C.ry) + 180; C.tx = 0; kick(); }
+
+    wrap.addEventListener("pointerdown", function (e) {
+      if (e.button !== 0) return;
+      wrap.setPointerCapture(e.pointerId);
+      C.drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, ry0: C.ry, rx0: C.rx, t0: performance.now(), lx: e.clientX, ly: e.clientY, lt: performance.now(), moved: false };
+      C.hx = C.hy = 0; C.vy = C.vx = 0;
+      kick();
+    });
+    wrap.addEventListener("pointermove", function (e) {
+      var d = C.drag;
+      if (!d) {
+        if (e.pointerType !== "mouse") return;
+        var r = wrap.getBoundingClientRect();
+        C.hy = ((e.clientX - r.left) / r.width - 0.5) * 16;
+        C.hx = -((e.clientY - r.top) / r.height - 0.5) * 12;
+        kick(); return;
+      }
+      if (e.pointerId !== d.id) return;
+      var dx = e.clientX - d.x0, dy = e.clientY - d.y0;
+      if (Math.abs(dx) + Math.abs(dy) > 6) d.moved = true;
+      var now = performance.now(), dtf = Math.max(1, (now - d.lt) / 16.667);
+      var nry = d.ry0 + dx * 0.55, nrx = clamp(d.rx0 - dy * 0.35, -28, 28);
+      C.vy = 0.6 * C.vy + 0.4 * ((nry - C.ry) / dtf);
+      C.vx = 0.6 * C.vx + 0.4 * ((nrx - C.rx) / dtf);
+      C.ry = nry; C.rx = nrx; d.lt = now;
+    });
+    function release(e, cancelled) {
+      var d = C.drag; if (!d || e.pointerId !== d.id) return;
+      C.drag = null;
+      var quick = performance.now() - d.t0 < 350;
+      if (!d.moved && quick && !cancelled) { flip(); return; }
+      C.ty = face(C.ry + clamp(C.vy, -40, 40) * 9);
+      C.tx = 0;
+      kick();
+    }
+    wrap.addEventListener("pointerup", function (e) { release(e, false); });
+    wrap.addEventListener("pointercancel", function (e) { release(e, true); });
+    wrap.addEventListener("pointerleave", function (e) { if (!C.drag && e.pointerType === "mouse") { C.hx = C.hy = 0; kick(); } });
+    wrap.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
+    wrap.addEventListener("dragstart", function (e) { e.preventDefault(); });
+    paint();
+  })();
+
+  // ---------- behave like an installed app on phones ----------
+  (function appMode() {
+    // Block pinch-zoom (iOS Safari ignores user-scalable=no in the browser) without blocking normal scrolling.
+    ["gesturestart", "gesturechange", "gestureend"].forEach(function (t) {
+      document.addEventListener(t, function (e) { e.preventDefault(); }, { passive: false });
+    });
+    document.addEventListener("touchmove", function (e) { if (e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
+    document.addEventListener("wheel", function (e) { if (e.ctrlKey) e.preventDefault(); }, { passive: false });
+
+    // Hide the bottom bar while the phone keyboard is open so it never floats over the form.
+    var coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+    var blurTimer = 0;
+    document.addEventListener("focusin", function (e) {
+      if (coarse && /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) { clearTimeout(blurTimer); document.body.classList.add("typing"); }
+    });
+    document.addEventListener("focusout", function () {
+      blurTimer = setTimeout(function () { document.body.classList.remove("typing"); window.scrollTo(window.scrollX, window.scrollY); }, 120);
+    });
+
+    // Status bar colour follows the screen: dark on sign-in, light inside the app.
+    var meta = $("themeColor");
+    function syncTheme() { meta.setAttribute("content", $("app").classList.contains("hidden") ? "#14123A" : "#F6F4EE"); }
+    new MutationObserver(syncTheme).observe($("app"), { attributes: true, attributeFilter: ["class"] });
+    syncTheme();
+  })();
+
+  // ---------- restore what was typed before a reconnect reload ----------
+  (function restoreDraft() {
+    var d = sget("sp_draft"); if (!d) return;
+    sset("sp_draft", null);
+    try {
+      d = JSON.parse(d);
+      if (d.mode === "login" || d.mode === "signup") setAuthMode(d.mode);
+      if (d.user) $("fUser").value = d.user;
+      if (d.mode === "login" && d.user) setTimeout(function () { toast("Reconnected. Please enter your password again."); }, 300);
+    } catch (e) {}
+  })();
+
+  // ---------- boot ----------
+  api("config").then(function (j) {
+    state.merchants = j.merchants;
+    if (j.green) state.green = j.green;
+    (j.universities || []).forEach(function (u) {
+      state.unis[u.key] = u;
+      $("fUni").appendChild(el("option", { value: u.key, text: u.name }));
+    });
+    var saved = load("cp_token");
+    if (saved) {
+      state.token = saved;
+      return api("me").then(function (m) { apply(m); markSeen(); showApp(); }).catch(function () { $("auth").classList.remove("hidden"); });
+    }
+    $("auth").classList.remove("hidden");
+  }).catch(function (e) {
+    $("auth").classList.remove("hidden");
+    $("authErr").textContent = e.message;
+  });
+})();
+</script>
+</body>
+</html>
